@@ -1,6 +1,6 @@
 # Ultra Secret Settings
 
-Ultra Secret Settings brings back Minecraft's Super Secret Settings with a wider selection of post-processing effects, customizable shader parameters and the ability to combine multiple effects. It also introduces Shader Glass, allowing you to apply effects to specific parts of your world.
+Ultra Secret Settings brings back Minecraft's Super Secret Settings with a wider selection of post-processing effects, customizable shader parameters and the ability to combine multiple effects. It also introduces Shader Glass, allowing you to apply effects to specific parts of your world
 
 ## Features
 
