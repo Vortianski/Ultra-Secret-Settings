@@ -1,0 +1,7 @@
+{
+  "key.ultra_secret_settings.open": "Open Ultra Secret Settings",
+  "key.categories.ultra_secret_settings": "Ultra Secret Settings",
+  "block.ultra_secret_settings.shader_glass": "Shader Glass",
+  "item.ultra_secret_settings.shader_wrench": "Shader Wrench",
+  "tooltip.ultra_secret_settings.shader_wrench": "Right-click Shader Glass to change its properties."
+}

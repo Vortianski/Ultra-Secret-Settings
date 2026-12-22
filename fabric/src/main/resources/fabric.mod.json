@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "ultra_secret_settings",
+  "version": "${version}",
+  "name": "Ultra Secret Settings",
+  "description": "Layer and configure post-processing shader effects",
+  "authors": [
+    "Vortianski"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/vortianski/projects",
+    "sources": "https://github.com/Vortianski/Ultra-Secret-Settings"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xox.labvorty.ultra_secret_settings.fabric.UltraSecretSettingsModFabric"
+    ],
+    "client": [
+      "xox.labvorty.ultra_secret_settings.fabric.client.UltraSecretSettingsModFabricClient"
+    ]
+  },
+  "mixins": [
+    "ultra_secret_settings.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vortylib": "*"
+  }
+}

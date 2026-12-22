@@ -1,0 +1,23 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        maven { url = 'https://maven.architectury.dev/' }
+        maven { url = 'https://files.minecraftforge.net/maven/' }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'ultra_secret_settings'
+
+include 'common'
+include 'fabric'
+include 'neoforge'
+
+def vortyLibPath = System.getenv("VORTYLIB_PATH") ?: "../vortylib-1.21.1"
+includeBuild(vortyLibPath) {
+    dependencySubstitution {
+        substitute module("xox.labvorty.vortylib:vortylib-common") using project(":common")
+        substitute module("xox.labvorty.vortylib:vortylib-fabric") using project(":fabric")
+        substitute module("xox.labvorty.vortylib:vortylib-neoforge") using project(":neoforge")
+    }
+}

@@ -1,0 +1,14 @@
+/.gradle/
+/.idea/
+/build/
+
+/common/build/
+/common/.gradle/
+
+/neoforge/build/
+/neoforge/.gradle/
+/neoforge/run/
+
+/fabric/build/
+/fabric/.gradle/
+/fabric/run/
